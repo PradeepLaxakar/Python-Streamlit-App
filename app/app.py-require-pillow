@@ -1,0 +1,13 @@
+import streamlit as st
+from PIL import Image
+
+st.title('Computer Vision with Streamlit (Mockup)')
+
+uploadedFile = st.file_uploader('Choose image', type=['jpg', 'jpeg'])
+
+if uploadedFile:
+    image = Image.open(uploadedFile)
+    st.image(image, caption='Uploaded image')
+    
+    if st.button('Analyze image'):
+        st.info("Azure functionality is disabled. This is just the UI!")
