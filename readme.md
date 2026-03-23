@@ -3,9 +3,9 @@
 ## Install Python first.
 
 
-## Install streamlit in local
+## Install dependency from requirement.txt
 ```
-pip install streamlit
+pip install -r requirements.txt
 ```
 
 ## Run the app
